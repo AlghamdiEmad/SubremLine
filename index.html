@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SubremLine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="https://i.postimg.cc/CKSsQ8Kj/logo-W.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- الخط العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <!-- الخط الإنجليزي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <a href="#" class="title"><span class="Special">S</span>ubrem<span class="Special">L</span>ine</a>
+        <p class="status"><span class="pulse-dot" aria-hidden="true"></span>Available</p>
+        <nav class="nav-links">
+            <a href="#hero">الرئيسية</a>
+            <a href="#projects">المشاريع</a>
+            <a href="#about">نبذة</a>
+            <a href="#contact" id="Special">تواصل معي</a>
+        </nav>
+        <button class="nav-toggle" type="button" aria-label="القائمة" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+    <section id="hero" class="hero">
+        <canvas id="nebula-canvas"></canvas>
+        <div class="hero-content">
+            <h1>هنا بتكون سيرة حياتي البرمجية</h1>
+            <p>مساحة تجمع أعمالي وتجاربي من البداية للنهاية.</p>
+            <div class="hero-actions">
+                <a href="#projects">تصفح المشاريع</a>
+                <a href="#contact">تواصل معي</a>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="projects">
+        <div class="section-header">
+            <h2>المشاريع</h2>
+            <p>مختارات من أعمالي وتجاربي البرمجية.</p>
+        </div>
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-thumb">
+                    <img src="image/project-1.jpeg" alt="اسم المشروع" loading="lazy">
+                </div>
+                <h3>اسم المشروع</h3>
+                <p>وصف مختصر للمشروع وماذا يقدّم.</p>
+                <a href="#">عرض المشروع</a>
+            </article>
+        </div>
+    </section>
+    <section id="about" class="about-section">
+        <canvas class="about-canvas" id="about-nebula-canvas"></canvas>
+
+        <div class="about-container">
+            <div class="about-image-box">
+                <div class="about-image-placeholder">
+                    <span class="about-placeholder-text">مكان الصورة لاحقاً</span>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <h2 class="about-title">البعض عني:</h2>
+                <p class="about-subtitle">رحلتي مع الأكواد وشغفي بالتقنية</p>
+
+                <p class="about-intro">
+                    حياك الله، أنا عماد - متخصص ببرمجة وتطوير ويب بكلية الاتصالات والمعلومات، شغوف بعالم التصميم
+                    والتطوير وهدفي التميز عن الغير.
+                </p>
+
+                <p class="about-story">
+                    بديت مشواري وعمري 15 سنة! تعلمت مزيج بين برمجة الويب والأمن السيبراني وعالم المتحكمات الدقيقة وأبدعت
+                    فيهم، لكن اخترت الويب كأساس واشتغلت على واجهات وتطبيقات ويب بـ HTML وCSS وJavaScript وBootstrap
+                    وSupabase، مع نشر نماذج على GitHub Pages. أسعى إلى تطوير نفسي أكثر، عشان كذا لا تتردد بـ <a
+                        href="#contact" class="Special about-contact-link" id="text_me">كتابة رسالة لي؟</a> وإعطائي وجهة
+                    نظرك عن أي شي.
+                </p>
+
+                <h3 class="about-skills-title">التقنيات والمهارات اللي عندي:</h3>
+                <ul class="about-skills-list">
+                    <li class="about-skill-item">HTML5</li>
+                    <li class="about-skill-item">CSS3</li>
+                    <li class="about-skill-item">JavaScript</li>
+                    <li class="about-skill-item">UI/UX Design</li>
+                    <li class="about-skill-item">C++</li>
+                    <li class="about-skill-item">Python</li>
+                    <li class="about-skill-item">Responsive Design</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact-section">
+        <div class="contact-header">
+            <h2 class="contact-title">تواصل معي</h2>
+            <p class="contact-subtitle">توصلك الرسالة مباشرة على واتساب.</p>
+        </div>
+
+        <div class="contact-chat-shell">
+            <form class="contact-form" action="#" method="post">
+                <div class="contact-field">
+                    <label class="contact-label" for="contact-name">الاسم</label>
+                    <input class="contact-input" type="text" id="contact-name" name="name" placeholder="اسمك" required>
+                </div>
+
+                <div class="contact-field">
+                    <label class="contact-label" for="contact-message">الرسالة</label>
+                    <textarea class="contact-textarea" id="contact-message" name="message" rows="3"
+                        placeholder="اكتب رسالتك..." required></textarea>
+                </div>
+
+                <button class="contact-submit" type="submit">إرسال على واتساب</button>
+            </form>
+
+            <div class="contact-info">
+                <a class="contact-link" href="https://github.com/AlghamdiEmad" target="_blank" rel="noopener">GitHub</a>
+                <a class="contact-link" href="https://profile.satr.codes/y50ib/public/overview" target="_blank"
+                    rel="noopener">Satr</a>
+                <a class="contact-link" href="mailto:emeduq@email.com">Email</a>
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span class="footer-brand">SubremLine</span>
+            <span class="footer-copy">© 2026 جميع الحقوق محفوظة</span>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
